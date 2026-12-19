@@ -1,4 +1,4 @@
-# Simple Learn
+# Learniq
 
 ## Inclusive Learning Platform
 
