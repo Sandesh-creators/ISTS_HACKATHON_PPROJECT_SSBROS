@@ -1,6 +1,6 @@
 # Inclusive Learning Platform
 
-An interactive, accessible, and gamified learning platform designed to make education easier, more engaging, and more enjoyable for students with learning disabilities such as dyslexia.
+An interactive, accessible, and gamified learning platform designed to make education easier, more engaging, and more enjoyable for students in a more friendly enviroment.
 
 ## About the Project
 
