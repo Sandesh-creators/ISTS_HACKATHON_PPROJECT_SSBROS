@@ -1,3 +1,0 @@
-[versions] kotlin = "2.0.0" compose = "1.8.0" room = "2.6.0" hilt = "2.51" junit = "4.20"
-[plugins] android = { id = "com.android.application", version = "9.4.0-rc01" } kotlin_jvm = { id = "org.jetbrains.kotlin.jvm", version = "2.0.0" } kotlin_android = { id = "org.jetbrains.kotlin.android", version = "2.0.0" }
-[libraries]
