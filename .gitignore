@@ -1,0 +1,45 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# OS-generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon
+Icon
+
+# Thumbs.db
+Thumbs.db
+
+# Finder control files
+.AppleDB
+.AppleDesktop
+
+# General
+*.log
+*.tmp
+*.cache
+
+# Build artifacts
+*.out
+*.exe
+*.o
+*.so
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment variables
+.env
+*.env
+
+# Git
+.git
