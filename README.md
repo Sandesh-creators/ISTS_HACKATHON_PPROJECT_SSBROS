@@ -4,7 +4,7 @@ An interactive, accessible, and gamified learning platform designed to make educ
 
 ## About the Project
 
-The Inclusive Learning Platform is a web application designed to help students learn complex subjects like Physics, Chemistry, Mathematics, and other academic topics through interactive, engaging, and accessible learning experiences.
+The **Inclusive Learning Platform** is a web application designed to help students learn complex subjects like Physics, Chemistry, Mathematics, and other academic topics through interactive, engaging, and accessible learning experiences.
 
 Traditional learning methods can be challenging for students with learning differences, particularly when educational content relies heavily on dense text, complicated explanations, or conventional teaching techniques.
 
