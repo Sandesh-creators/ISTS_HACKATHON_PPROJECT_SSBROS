@@ -1,4 +1,9 @@
 # Lumora: By Team SSBROS
+
+<p align="left">
+  <img src="assets/favicon.ico" alt="Lumora Logo" width="96" />
+</p>
+
 ## Team Members
 1. **Shandesh Tiwari**
 2. **Seejan Bhandari**
