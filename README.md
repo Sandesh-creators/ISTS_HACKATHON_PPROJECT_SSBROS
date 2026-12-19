@@ -1,4 +1,6 @@
-# Inclusive Learning Platform
+# Simple Learn
+
+## Inclusive Learning Platform
 
 An interactive, accessible, and gamified learning platform designed to make education easier, more engaging, and more enjoyable for students with learning disabilities such as dyslexia.
 
