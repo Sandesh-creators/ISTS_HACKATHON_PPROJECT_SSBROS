@@ -102,9 +102,6 @@ Instead of forcing students to adapt to traditional learning methods, the platfo
 This project is under active development. Features, technologies, and implementation details may change as the platform evolves.
 
 
-## 📄 License
-
-The licensing terms for this project are yet to be determined.
 
 ---
 
