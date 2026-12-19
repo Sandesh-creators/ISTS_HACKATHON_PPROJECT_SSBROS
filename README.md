@@ -14,12 +14,11 @@ The goal is to create an inclusive learning environment where every student can 
 
 ## Objectives
 
-- Make education more accessible to students with learning disabilities.
+- Make education more accessible to students.
 - Provide alternative ways to understand complex concepts.
 - Encourage active learning through interactive activities and educational games.
-- Adapt learning experiences to individual student needs and preferences.
 - Improve student engagement, confidence, and knowledge retention.
-- Create a friendly, distraction-conscious, and supportive learning environment.
+- Create a friendly, distraction conscious, and supportive learning environment.
 
 ## Key Features
 
@@ -28,13 +27,6 @@ The goal is to create an inclusive learning environment where every student can 
 - Break complicated topics into smaller, easier-to-understand sections.
 - Explore concepts through interactive lessons and activities.
 - Learn at an individual pace.
-
-### Dyslexia-Friendly Interface
-- Readable typography and adjustable font sizes.
-- Customizable text spacing and line height.
-- Carefully selected color combinations and themes.
-- Reduced visual clutter and easy-to-navigate layouts.
-- Text-to-speech support for listening to learning materials.
 
 ### Gamified Education
 - Educational games and interactive challenges.
@@ -66,8 +58,6 @@ The goal is to create an inclusive learning environment where every student can 
 ## Target Audience
 
 The platform is primarily designed for:
-
-- Students with dyslexia.
 - Students with other learning differences.
 - Students who struggle with traditional teaching methods.
 - Students who prefer visual, auditory, or interactive learning.
