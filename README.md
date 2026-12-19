@@ -1,4 +1,8 @@
-# Learniq
+# Lumora: By Team SSBROS
+## Team Members
+1. Sandesh Tiwari
+2. Seejan Bhandari
+
 
 ## Inclusive Learning Platform
 
